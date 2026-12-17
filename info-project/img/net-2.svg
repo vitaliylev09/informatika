@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600">
+<rect width="400" height="600" fill="#1d4ed8"/>
+<rect x="20" y="20" width="360" height="560" fill="none" stroke="#ffffff" stroke-width="3"/>
+<text x="200" y="290" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="36" fill="#ffffff"><tspan x="200" dy="0">IP-адреса</tspan></text>
+<text x="200" y="540" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#ffffff">адреса</text>
+</svg>
